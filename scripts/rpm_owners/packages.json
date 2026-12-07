@@ -1714,6 +1714,13 @@
         "package": "kmod",
         "status": "packaged"
     },
+    "kmod-drbd": {
+        "added_by": "XCP-ng",
+        "note": "dep of linstor",
+        "maintainer": "Storage",
+        "package": "kmod-drbd",
+        "status": "packaged"
+    },
     "kpatch": {
         "added_by": "XS",
         "maintainer": "Hypervisor & Kernel",
@@ -2414,6 +2421,13 @@
         "maintainer": "OS Platform & Release",
         "note": "dep of netdata",
         "package": "libyaml",
+        "status": "packaged"
+    },
+    "linstor": {
+        "added_by": "XCP-ng",
+        "maintainer": "Storage",
+        "note": "XOSTOR dep",
+        "package": "linstor",
         "status": "packaged"
     },
     "linstor-client": {
@@ -4502,6 +4516,20 @@
         "added_by": "XS",
         "maintainer": "OS Platform & Release",
         "package": "telnet",
+        "status": "packaged"
+    },
+    "temurin-21-jdk": {
+        "added_by": "XCP-ng",
+        "maintainer": "OS Platform & Release",
+        "note": "dep of linstor",
+        "package": "temurin-21-jdk",
+        "status": "packaged"
+    },
+    "temurin-21-jre-headless": {
+        "added_by": "XCP-ng",
+        "maintainer": "OS Platform & Release",
+        "note": "dep of linstor",
+        "package": "temurin-21-jre-headless",
         "status": "packaged"
     },
     "test-ring0": {
