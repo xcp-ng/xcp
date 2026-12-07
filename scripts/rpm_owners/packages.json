@@ -4504,6 +4504,20 @@
         "package": "telnet",
         "status": "packaged"
     },
+    "temurin-21-jdk": {
+        "added_by": "XCP-ng",
+        "maintainer": "OS Platform & Release",
+        "note": "dep of linstor",
+        "package": "temurin-21-jdk",
+        "status": "packaged"
+    },
+    "temurin-21-jre-headless": {
+        "added_by": "XCP-ng",
+        "maintainer": "OS Platform & Release",
+        "note": "dep of linstor",
+        "package": "temurin-21-jre-headless",
+        "status": "packaged"
+    },
     "test-ring0": {
         "added_by": "XS",
         "maintainer": "Hypervisor & Kernel",
