@@ -1714,6 +1714,13 @@
         "package": "kmod",
         "status": "packaged"
     },
+    "kmod-drbd": {
+        "added_by": "XCP-ng",
+        "note": "dep of linstor",
+        "maintainer": "Storage",
+        "package": "kmod-drbd",
+        "status": "packaged"
+    },
     "kpatch": {
         "added_by": "XS",
         "maintainer": "Hypervisor & Kernel",
