@@ -2416,6 +2416,13 @@
         "package": "libyaml",
         "status": "packaged"
     },
+    "linstor": {
+        "added_by": "XCP-ng",
+        "maintainer": "Storage",
+        "note": "XOSTOR dep",
+        "package": "linstor",
+        "status": "packaged"
+    },
     "linstor-client": {
         "added_by": "XCP-ng",
         "maintainer": "Storage",
